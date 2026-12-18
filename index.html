@@ -1,0 +1,378 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Galaicha Ghar | Handcrafted Carpets &amp; Rugs — Basantapur, Kathmandu</title>
+  <meta name="description" content="Galaicha Ghar in Basantapur, Kathmandu offers authentic carpets, hallway runners, and plush rugs priced from Rs. 1,200 to Rs. 10,000. Order via WhatsApp at 986-6898575." />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            crimson: '#8B1E24',
+            royal: '#1B3B6F',
+            gold: '#C89B3C',
+            cream: '#FAF6F0',
+            charcoal: '#24211E'
+          }
+        }
+      }
+    };
+  </script>
+  <style>
+    html { scroll-behavior: smooth; }
+    .carpet-img { transition: transform 0.45s ease; }
+    .product-card:hover .carpet-img { transform: scale(1.06); }
+  </style>
+</head>
+<body class="bg-cream text-charcoal font-sans antialiased">
+
+  <!-- Header / Navigation -->
+  <header class="sticky top-0 z-40 bg-white/95 backdrop-blur border-b border-stone-200 shadow-sm">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between">
+      <a href="#home" class="flex items-center gap-3">
+        <div class="w-10 h-10 rounded-full bg-crimson flex items-center justify-center text-gold font-serif font-bold text-lg shadow">
+          GG
+        </div>
+        <div>
+          <span class="block font-serif text-xl font-bold tracking-tight text-crimson leading-none">Galaicha Ghar</span>
+          <span class="block text-[11px] uppercase tracking-widest text-stone-500">Basantapur, Kathmandu</span>
+        </div>
+      </a>
+
+      <nav class="hidden md:flex items-center gap-7 text-sm font-medium">
+        <a href="#home" class="hover:text-crimson transition">Home</a>
+        <a href="#about" class="hover:text-crimson transition">About Us</a>
+        <a href="#products" class="hover:text-crimson transition">Products</a>
+        <a href="#blog" class="hover:text-crimson transition">Blog</a>
+        <a href="#contact" class="hover:text-crimson transition">Contact</a>
+      </nav>
+
+      <div class="flex items-center gap-3">
+        <a href="https://wa.me/9779866898575?text=Namaste%20Galaicha%20Ghar!%20I%20would%20like%20to%20inquire%20about%20your%20carpets."
+           target="_blank" rel="noopener"
+           class="hidden sm:inline-flex items-center gap-1.5 bg-green-600 hover:bg-green-700 text-white text-xs font-semibold px-3.5 py-2 rounded-full transition">
+          WhatsApp: 986-6898575
+        </a>
+        <button id="openCartBtn" class="relative bg-crimson hover:bg-red-900 text-white text-sm font-semibold px-4 py-2 rounded-full transition">
+          Cart (<span id="cartCount">0</span>)
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section id="home" class="bg-gradient-to-br from-charcoal via-[#351b1d] to-royal text-white">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16 md:py-24 grid md:grid-cols-2 gap-10 items-center">
+      <div>
+        <span class="inline-block bg-gold/20 text-gold border border-gold/40 text-xs font-semibold uppercase tracking-widest px-3 py-1 rounded-full mb-5">
+          Basantapur Heritage Collection
+        </span>
+        <h1 class="font-serif text-4xl sm:text-5xl font-bold leading-tight mb-5">
+          Weaving Heritage into Every Home
+        </h1>
+        <p class="text-stone-200 text-base sm:text-lg leading-relaxed mb-8">
+          Authentic Nepali carpets, durable hallway runners, and plush floral rugs curated in the heart of Basantapur, Kathmandu. Affordable luxury ranging from <strong>Rs. 1,200 to Rs. 10,000</strong>.
+        </p>
+        <div class="flex flex-wrap gap-3">
+          <a href="#products" class="bg-gold hover:bg-yellow-600 text-charcoal font-bold px-6 py-3 rounded-full transition">
+            Explore Collection
+          </a>
+          <a href="https://wa.me/9779866898575?text=Namaste%20Galaicha%20Ghar!%20I%20want%20to%20order%20a%20carpet."
+             target="_blank" rel="noopener"
+             class="border border-white/40 hover:bg-white/10 text-white font-semibold px-6 py-3 rounded-full transition">
+            Order on WhatsApp
+          </a>
+        </div>
+      </div>
+
+      <div class="relative">
+        <div class="rounded-2xl overflow-hidden shadow-2xl border-4 border-gold/40 bg-stone-800">
+          <img src="1000102074.jpg" alt="Crimson Dragon Medallion Carpet from Galaicha Ghar" class="w-full h-72 sm:h-96 object-cover" />
+        </div>
+        <div class="absolute -bottom-4 left-4 bg-white text-charcoal rounded-xl shadow-lg px-4 py-3 border border-stone-200">
+          <p class="text-xs text-stone-500 uppercase tracking-wide">Featured Best Seller</p>
+          <p class="font-bold text-crimson">Crimson Dragon Carpet — Rs. 8,500</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- About Us -->
+  <section id="about" class="py-16 md:py-20 bg-white">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid md:grid-cols-2 gap-12 items-center">
+      <div>
+        <span class="text-xs font-bold uppercase tracking-widest text-crimson">Our Story</span>
+        <h2 class="font-serif text-3xl sm:text-4xl font-bold mt-2 mb-5">Rooted in Basantapur, Made for Modern Homes</h2>
+        <p class="text-stone-600 leading-relaxed mb-4">
+          Located near the historic streets of <strong>Basantapur, Kathmandu</strong>, Galaicha Ghar brings timeless carpet artistry to everyday Nepali households. Whether you are furnishing a family living room, brightening a hallway, or adding cozy warmth beside your bed, we offer carefully selected pieces that balance tradition, durability, and fair pricing.
+        </p>
+        <p class="text-stone-600 leading-relaxed mb-6">
+          Every rug in our store is inspected for weave density, vibrant dye quality, and easy maintenance—so you can invest in lasting comfort without overspending.
+        </p>
+        <div class="grid grid-cols-3 gap-4 pt-2 border-t border-stone-200">
+          <div>
+            <p class="text-2xl font-bold text-crimson">Rs. 1.2k</p>
+            <p class="text-xs text-stone-500">Starting Price</p>
+          </div>
+          <div>
+            <p class="text-2xl font-bold text-crimson">Rs. 10k</p>
+            <p class="text-xs text-stone-500">Premium Range</p>
+          </div>
+          <div>
+            <p class="text-2xl font-bold text-crimson">Same-Day</p>
+            <p class="text-xs text-stone-500">Valley Inquiry</p>
+          </div>
+        </div>
+      </div>
+      <div class="rounded-2xl overflow-hidden shadow-lg border border-stone-200">
+        <img src="1000102076.jpg" alt="Royal Blue and Tan Floral Carpet" class="w-full h-80 object-cover" />
+      </div>
+    </div>
+  </section>
+
+  <!-- Products & Services -->
+  <section id="products" class="py-16 md:py-20 bg-cream">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex flex-col md:flex-row md:items-end md:justify-between gap-4 mb-10">
+        <div>
+          <span class="text-xs font-bold uppercase tracking-widest text-crimson">Our Collection</span>
+          <h2 class="font-serif text-3xl sm:text-4xl font-bold mt-2">Carpets &amp; Runners</h2>
+          <p class="text-stone-600 mt-1">All prices range from <strong>Rs. 1,200 to Rs. 10,000</strong>. Click any item to add to cart or order directly on WhatsApp.</p>
+        </div>
+
+        <div class="flex flex-wrap gap-2" id="filterButtons">
+          <button data-filter="all" class="filter-btn bg-crimson text-white text-sm font-semibold px-4 py-2 rounded-full">All</button>
+          <button data-filter="living" class="filter-btn bg-white border border-stone-300 text-sm font-semibold px-4 py-2 rounded-full hover:border-crimson">Living Room</button>
+          <button data-filter="runner" class="filter-btn bg-white border border-stone-300 text-sm font-semibold px-4 py-2 rounded-full hover:border-crimson">Runners</button>
+          <button data-filter="plush" class="filter-btn bg-white border border-stone-300 text-sm font-semibold px-4 py-2 rounded-full hover:border-crimson">Plush &amp; Budget</button>
+        </div>
+      </div>
+
+      <div id="productGrid" class="grid sm:grid-cols-2 lg:grid-cols-3 gap-7"></div>
+    </div>
+  </section>
+
+  <!-- Blog / Insights -->
+  <section id="blog" class="py-16 md:py-20 bg-white">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center max-w-2xl mx-auto mb-12">
+        <span class="text-xs font-bold uppercase tracking-widest text-crimson">Blog &amp; Insights</span>
+        <h2 class="font-serif text-3xl sm:text-4xl font-bold mt-2">Carpet Care &amp; Home Styling Guides</h2>
+        <p class="text-stone-600 mt-2">Practical advice to help you choose, style, and preserve your galaicha across Nepal's seasons.</p>
+      </div>
+
+      <div class="grid md:grid-cols-2 gap-8">
+        <article class="bg-cream rounded-2xl overflow-hidden border border-stone-200 shadow-sm flex flex-col">
+          <img src="1000102069.jpg" alt="Guide to choosing a galaicha" class="w-full h-56 object-cover" />
+          <div class="p-6 flex-1 flex flex-col">
+            <span class="text-xs font-semibold text-crimson uppercase tracking-wider">Buying Guide</span>
+            <h3 class="font-serif text-2xl font-bold mt-1 mb-3">How to Choose the Right Galaicha for Your Kathmandu Home</h3>
+            <p class="text-stone-600 text-sm leading-relaxed mb-5 flex-1">
+              Matching carpet colors, pile thickness, and room dimensions can transform a space instantly. Learn how to pick the ideal rug for living rooms, hallways, and bedrooms on a budget.
+            </p>
+            <button onclick="openBlog(0)" class="self-start text-sm font-bold text-crimson hover:underline">Read Full Article &rarr;</button>
+          </div>
+        </article>
+
+        <article class="bg-cream rounded-2xl overflow-hidden border border-stone-200 shadow-sm flex flex-col">
+          <img src="1000102072.jpg" alt="Caring for your carpet" class="w-full h-56 object-cover" />
+          <div class="p-6 flex-1 flex flex-col">
+            <span class="text-xs font-semibold text-crimson uppercase tracking-wider">Maintenance</span>
+            <h3 class="font-serif text-2xl font-bold mt-1 mb-3">Caring for Your Carpet Through Monsoon &amp; Winter</h3>
+            <p class="text-stone-600 text-sm leading-relaxed mb-5 flex-1">
+              Dust, humidity, and heavy foot traffic can shorten a rug's life if neglected. Follow these simple seasonal habits to keep colors vibrant and fibers fresh for years.
+            </p>
+            <button onclick="openBlog(1)" class="self-start text-sm font-bold text-crimson hover:underline">Read Full Article &rarr;</button>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Us -->
+  <section id="contact" class="py-16 md:py-20 bg-cream border-t border-stone-200">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid md:grid-cols-2 gap-12">
+      <div>
+        <span class="text-xs font-bold uppercase tracking-widest text-crimson">Get in Touch</span>
+        <h2 class="font-serif text-3xl sm:text-4xl font-bold mt-2 mb-4">Visit Galaicha Ghar</h2>
+        <p class="text-stone-600 mb-6">Have questions about sizes, custom orders, or wholesale pricing? Reach out to us directly on WhatsApp or visit our shop in Basantapur.</p>
+
+        <div class="space-y-4 text-sm">
+          <div class="flex items-start gap-3">
+            <span class="font-bold text-crimson w-24">Location:</span>
+            <span>Basantapur, Kathmandu, Nepal</span>
+          </div>
+          <div class="flex items-start gap-3">
+            <span class="font-bold text-crimson w-24">WhatsApp:</span>
+            <a href="https://wa.me/9779866898575" target="_blank" rel="noopener" class="text-green-700 font-semibold hover:underline">+977 986-6898575</a>
+          </div>
+          <div class="flex items-start gap-3">
+            <span class="font-bold text-crimson w-24">Hours:</span>
+            <span>Sunday – Saturday, 9:00 AM – 7:00 PM</span>
+          </div>
+          <div class="flex items-start gap-3">
+            <span class="font-bold text-crimson w-24">Socials:</span>
+            <span>Instagram / Facebook / TikTok / YouTube: <strong>@galaichaghar.np</strong></span>
+          </div>
+        </div>
+
+        <a href="https://wa.me/9779866898575?text=Namaste%20Galaicha%20Ghar!%20I%20would%20like%20to%20visit%20or%20order."
+           target="_blank" rel="noopener"
+           class="mt-7 inline-flex items-center gap-2 bg-green-600 hover:bg-green-700 text-white font-semibold px-6 py-3 rounded-full transition shadow">
+          Chat on WhatsApp (986-6898575)
+        </a>
+      </div>
+
+      <form id="contactForm" class="bg-white p-7 rounded-2xl shadow-sm border border-stone-200 space-y-4">
+        <h3 class="font-serif text-xl font-bold mb-2">Send an Inquiry</h3>
+        <div>
+          <label class="block text-xs font-semibold uppercase tracking-wide text-stone-500 mb-1">Full Name</label>
+          <input type="text" id="contactName" required placeholder="Your name" class="w-full border border-stone-300 rounded-lg px-3.5 py-2.5 text-sm focus:outline-none focus:border-crimson" />
+        </div>
+        <div>
+          <label class="block text-xs font-semibold uppercase tracking-wide text-stone-500 mb-1">Phone / WhatsApp</label>
+          <input type="tel" id="contactPhone" required placeholder="98X-XXXXXXX" class="w-full border border-stone-300 rounded-lg px-3.5 py-2.5 text-sm focus:outline-none focus:border-crimson" />
+        </div>
+        <div>
+          <label class="block text-xs font-semibold uppercase tracking-wide text-stone-500 mb-1">Message</label>
+          <textarea id="contactMsg" rows="4" required placeholder="Which carpet or size are you looking for?" class="w-full border border-stone-300 rounded-lg px-3.5 py-2.5 text-sm focus:outline-none focus:border-crimson"></textarea>
+        </div>
+        <button type="submit" class="w-full bg-crimson hover:bg-red-900 text-white font-bold py-3 rounded-lg transition">
+          Send via WhatsApp
+        </button>
+      </form>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-charcoal text-stone-300 py-10">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-sm">
+      <div>
+        <span class="font-serif text-lg font-bold text-white">Galaicha Ghar</span> — Basantapur, Kathmandu
+      </div>
+      <div>
+        WhatsApp: <a href="https://wa.me/9779866898575" target="_blank" rel="noopener" class="text-gold hover:underline">986-6898575</a>
+      </div>
+      <div class="text-stone-400 text-xs">&copy; 2026 Galaicha Ghar. All rights reserved.</div>
+    </div>
+  </footer>
+
+  <!-- Floating WhatsApp Button -->
+  <a href="https://wa.me/9779866898575?text=Namaste%20Galaicha%20Ghar!%20I%20have%20a%20question%20about%20your%20carpets."
+     target="_blank" rel="noopener" aria-label="Chat on WhatsApp"
+     class="fixed bottom-5 right-5 z-40 bg-green-600 hover:bg-green-700 text-white font-bold px-4 py-3 rounded-full shadow-xl flex items-center gap-2 transition">
+    <span>WhatsApp</span>
+    <span class="text-xs font-normal opacity-90 hidden sm:inline">986-6898575</span>
+  </a>
+
+  <!-- Shopping Cart Drawer -->
+  <div id="cartDrawer" class="fixed inset-0 z-50 hidden">
+    <div id="cartOverlay" class="absolute inset-0 bg-black/50"></div>
+    <div class="absolute right-0 top-0 h-full w-full max-w-md bg-white shadow-2xl flex flex-col">
+      <div class="p-5 border-b border-stone-200 flex items-center justify-between">
+        <h3 class="font-serif text-xl font-bold">Your Cart</h3>
+        <button id="closeCartBtn" class="text-stone-500 hover:text-charcoal text-2xl leading-none">&times;</button>
+      </div>
+      <div id="cartItems" class="flex-1 overflow-y-auto p-5 space-y-4"></div>
+      <div class="p-5 border-t border-stone-200 bg-cream">
+        <div class="flex justify-between font-bold text-lg mb-4">
+          <span>Total</span>
+          <span id="cartTotal">Rs. 0</span>
+        </div>
+        <button id="checkoutWhatsApp" class="w-full bg-green-600 hover:bg-green-700 text-white font-bold py-3 rounded-lg transition">
+          Order Cart via WhatsApp (986-6898575)
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Blog Modal -->
+  <div id="blogModal" class="fixed inset-0 z-50 hidden flex items-center justify-center p-4 bg-black/60">
+    <div class="bg-white rounded-2xl max-w-2xl w-full max-h-[85vh] overflow-y-auto shadow-2xl p-6 sm:p-8 relative">
+      <button onclick="closeBlog()" class="absolute top-4 right-4 text-stone-500 hover:text-charcoal text-2xl leading-none">&times;</button>
+      <span id="modalTag" class="text-xs font-bold text-crimson uppercase tracking-wider"></span>
+      <h3 id="modalTitle" class="font-serif text-2xl sm:text-3xl font-bold mt-1 mb-4"></h3>
+      <div id="modalBody" class="text-stone-700 text-sm sm:text-base leading-relaxed space-y-4"></div>
+    </div>
+  </div>
+
+  <script>
+    const WHATSAPP_NUMBER = "9779866898575";
+
+    const products = [
+      {
+        id: 1,
+        name: "Royal Crimson Medallion Carpet",
+        category: "living",
+        price: 9800,
+        size: "6 x 9 ft",
+        image: "1000102069.jpg",
+        desc: "Deep red living room carpet with ornate central floral medallion and cream-gold border."
+      },
+      {
+        id: 2,
+        name: "Crimson Dragon Medallion Carpet",
+        category: "living",
+        price: 8500,
+        size: "5 x 8 ft",
+        image: "1000102074.jpg",
+        desc: "Traditional dragon motif centerpiece with Greek-key inner trim and bold black-gold outer border."
+      },
+      {
+        id: 3,
+        name: "Royal Blue & Tan Floral Carpet",
+        category: "living",
+        price: 6200,
+        size: "5 x 7 ft",
+        image: "1000102076.jpg",
+        desc: "Vibrant royal blue center framed by tan floral scrollwork and geometric corner accents."
+      },
+      {
+        id: 4,
+        name: "Blue Daisy Modern Area Rug",
+        category: "living",
+        price: 5400,
+        size: "4 x 6 ft",
+        image: "1000102066.jpg",
+        desc: "Bright cobalt blue rug with oversized beige daisies and flowing vine border."
+      },
+      {
+        id: 5,
+        name: "Emerald Peony Hallway Runner",
+        category: "runner",
+        price: 3400,
+        size: "2 x 8 ft",
+        image: "1000102072.jpg",
+        desc: "Soft quilted hallway runner with emerald green sides, cream center strip, and red peonies."
+      },
+      {
+        id: 6,
+        name: "Himalayan Geometric Runner",
+        category: "runner",
+        price: 2800,
+        size: "2 x 7 ft",
+        image: "1000102075.jpg",
+        desc: "Maroon runner bordered with turquoise Greek-key lines and traditional diamond patterns."
+      },
+      {
+        id: 7,
+        name: "Plush Red Rose Throw Mat",
+        category: "plush",
+        price: 1200,
+        size: "2 x 4 ft",
+        image: "1000102073.jpg",
+        desc: "Cozy velvet-soft throw rug featuring bold red rose blossoms and deep maroon edging."
+      }
+    ];
+
+    const blogs = [
+      {
+        tag: "Buying Guide",
+        title: "How to Choose the Right Galaicha for Your Kathmandu Home",
+        body: `
+          <p>Choosing a carpet is about more than picking a pretty pattern—it shapes how warm, spacious, and welcoming your room feels. Here is a quick guide from our Basantapur showroom:</p>
+          <p><strong>1. Match size to the room:</strong> For living rooms, a 5x7 ft or 6x9 ft medallion carpet anchors the seating area cleanly. In narrow hallways and kitchens, a 2x7 ft or 2x8 ft runner protects floors and adds instant color.</p>
+          <p><strong>2. Balance color with daylight:</strong> Bright rooms handle deep crimson and royal blue carp
